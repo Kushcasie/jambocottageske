@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jambocottageske.co.ke/sitemap.xml
